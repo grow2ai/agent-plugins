@@ -50,7 +50,7 @@ Claude Code:
 
 ```
 /plugin marketplace add grow2ai/agent-plugins
-/plugin install aelo@grow2ai
+/plugin install aelo-sales-analytics@grow2ai
 /mcp
 ```
 

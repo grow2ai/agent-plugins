@@ -1,9 +1,10 @@
 {
-  "name": "aelo",
+  "name": "aelo-sales-analytics",
+  "displayName": "Aelo Sales Analytics",
   "description": "Sales analytics from your conversations, in Claude: ask what is happening in your deals and why, and get answers with quotes and timecodes from your calls and chats. Read-only, within your own Aelo access.",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "author": {
-    "name": "Aelo",
+    "name": "Auspex Streamline S.L.",
     "email": "support@aelo.cloud",
     "url": "https://aelo.cloud"
   },
